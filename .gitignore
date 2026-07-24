@@ -1,0 +1,13 @@
+.env
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+logs/
+ref_groksearch/
+.claude/settings.local.json
+docker-compose.yml
+.pytest_cache/
+.ruff_cache/
+arch/

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-searxng"
+version = "1.0.0"
+description = "Grok web search exposed through a SearXNG-compatible HTTP API and a Streamable HTTP MCP server"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["fastapi>=0.115.0", "httpx>=0.28.0", "uvicorn[standard]>=0.30.0", "fastmcp>=3.4.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0", "pytest-asyncio>=0.23.0", "asgi-lifespan>=2.0.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+asyncio_mode = "auto"
+
+[tool.setuptools.packages.find]
+where = ["src"]
